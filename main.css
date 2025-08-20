@@ -1,0 +1,37 @@
+body{
+    background-color: #2A5D5A;
+}
+.tittle{
+padding-top: 24px;
+padding-bottom: 24px;
+width: 636px;
+margin: 20px auto;
+color: #ffffff;
+font-size: 64px;
+font-weight: 700;
+text-align: justify;
+background-color: #311313;
+text-align: center;
+}
+.ota{
+    padding: 45px 52px;
+width: 1000px;
+ margin: 0 auto;
+box-sizing: border-box;
+border: 10px solid rgb(255, 6, 6);
+background: rgb(0, 0, 0);
+}
+.bola{
+    background-color: rgb(31, 232, 183);
+    height: 100px;
+    text-align: justify;
+    font-size: 20px;
+}
+.bbola{
+    background-color: rgb(31, 232, 183);
+    height: 100px;
+    text-align: justify;
+    font-size: 20px;
+    padding: 10px;
+}
+
